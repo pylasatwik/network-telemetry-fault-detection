@@ -1,0 +1,4 @@
+seed: 42
+sites: 10
+days: 21
+missing_rate: 0.01

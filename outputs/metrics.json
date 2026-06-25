@@ -1,0 +1,7 @@
+{
+  "point_precision": 0.4417910447761194,
+  "point_recall": 0.13503649635036497,
+  "point_f1": 0.20684835779175403,
+  "event_recall": 0.7,
+  "false_alert_points_per_site_day": 1.7
+}
